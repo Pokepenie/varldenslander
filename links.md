@@ -1,7 +1,7 @@
 # Links
 
 ## GitHub Repository
-<!-- Add your GitHub repo URL here -->
+https://github.com/Pokepenie/varldenslander
 
 ## Deployed Project
-<!-- Add your Netlify URL here -->
+https://varldenslander.netlify.app
