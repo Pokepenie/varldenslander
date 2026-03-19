@@ -1,0 +1,53 @@
+/* Light mode variables (default) */
+:root {
+  --bg-color: #fafafa;
+  --element-color: #ffffff;
+  --text-color: #111517;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --input-color: #ffffff;
+  --border-color: #e0e0e0;
+  --placeholder-color: #848484;
+  --secondary-text-color: #555;
+}
+
+/* Dark mode variables */
+body.dark {
+  --bg-color: #202c37;
+  --element-color: #2b3945;
+  --text-color: #ffffff;
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  --input-color: #2b3945;
+  --border-color: #3a4f63;
+  --placeholder-color: #aab4be;
+  --secondary-text-color: #cdd5dc;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Nunito Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+img {
+  display: block;
+}
